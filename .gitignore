@@ -1,0 +1,15 @@
+.env
+.env.*
+*.key
+*.pem
+credentials*
+*secret*
+*token*
+__pycache__/
+.venv/
+node_modules/
+data/
+exports/
+*.xlsx
+*.xls
+*.csv
