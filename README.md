@@ -14,7 +14,7 @@ Controlled public repository for planning-system methods, calculation rules, and
 Do not commit company data, customer or employee data, credentials, API keys, tokens, exports, or operational spreadsheets. Keep secrets in approved secure storage and operational data in its source systems. Examples must use generic or clearly hypothetical numbers.
 
 ## Structure
-- `docs/` — calculation rules, supply-chain analysis catalogue, and design notes
+- `docs/` — calculation rules, planning-system analyses, supply-chain analysis catalogue, and design notes
 - `src/` — application and calculation code
 - `tests/` — automated checks
 
